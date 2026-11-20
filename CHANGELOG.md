@@ -22,6 +22,8 @@ This was unintentionally removed as a bug previously; it has now been restored.
 There have been some rather large maps in the RAGL map contest, and on average
 it seems that the RAEL map pool had smaller maps on average.
 * Unano - 2026-10-20: got to say, this camera zoom is really nice
+* spetsnaz84 - 2026-10-31: I cannot say I like the restriction on the zooming out. really messes up the game for me. now the graphics look awful with those big pixels
+* bete: For me, although zoomed-in version is a bit pixelated, it looks better. When zoomed out on my 15" laptop infantry look like ants. I hate that. Gameplay wise, b/c of how simple ORA RA is, zoomed out version is actually ruining gameplay. It makes games pretty limited of what you can do to harm opponent.
 
 ## Reaction to 5.6
 ##### Rangers
