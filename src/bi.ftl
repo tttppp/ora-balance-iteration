@@ -82,10 +82,10 @@ faction-ukraine-override =
      Special Unit: Demolition Truck
 
 briefing =
-    ••• Balance Iteration 5.9.0 •••
+    ••• Balance Iteration 5.10.0 •••
     - Credits for various things: The Combined Arms Mod, Blackened, FRenzy, Orb, Pinkthoth, Punsho, TTTPPP, Tux, Widow and probably many others
 
-    - Custom BI 5.9.0 balance:
+    - Custom BI 5.10.0 balance:
       • General changes
         • ERCC refinery 2.1, BCC rax 1.1, ACC airfield 1.0
         • Veterancy is now a 3-tier system with no speed bonuses for infantry
@@ -129,7 +129,7 @@ briefing =
         • Flamethrower built only by Ukraine, cost 250 (down from 300), health 5000 (up from 4000)
 
       • T2 changes
-        • Spy can no longer get veterancy from infiltrations
+        • Spy can no longer infiltrate rax, war factory, helipad or air field
         • British Spy cost 500 (up from 250)
         • Blackhawk speed 113 (up from 112)
         • French Turret based on Turret, France only, power 60 (up from 40), damage 23000 (up from 4000), spread 256 (up from 128), falloff [100, 51, 37, 14, 5, 0] (from [100, 37, 14, 5, 0]), range 7c0 (up from 6c512), turn speed 12 (down from 48), reload delay 75 (up from 30), bullet speed 468 (down from 682)

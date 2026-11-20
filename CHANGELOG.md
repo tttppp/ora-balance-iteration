@@ -3,6 +3,10 @@
 The rationale behind the changes in each release is given in this file,
 along with comments from players to back it up.
 
+## 5.10.0
+##### Fake production structures can only be infiltrated by British spies
+Fix a bug where non-British spies could distinguish between fakes and real buildings by cursor. This only affects Fake Tent and Fake War Factory, since there is no fake helipad and Naval Yard and Sub Pen can be infiltrated by all spies (for sonar pulse).
+
 ## 5.9.0
 ##### Gap Generators no longer slow units when unpowered
 Fix a bug where gap generators slowed units regardless of power.

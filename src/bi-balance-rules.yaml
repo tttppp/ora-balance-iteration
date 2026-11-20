@@ -34,6 +34,13 @@
 	RevealsShroud:
 		Range: 4c0
 
+^EnglishInfiltratableFake:
+	Inherits: ^InfiltratableFake
+	Targetable:
+		TargetTypes: GroundActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate
+	InfiltrateForDecoration:
+		Types: SPY.England.Infiltrate
+
 ^GainsExperience:
 	GainsExperience:
 		Conditions:
@@ -476,6 +483,12 @@ SYRF:
 SPEF:
 	Valued:
 		Cost: 60
+
+TENF:
+	Inherits@infiltrate: ^EnglishInfiltratableFake
+
+WEAF:
+	Inherits@infiltrate: ^EnglishInfiltratableFake
 
 camera.spyplane:
 	DetectCloaked:
