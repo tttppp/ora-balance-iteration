@@ -1,0 +1,46 @@
+^HeavyMG:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 28
+
+^LightMG:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Light: 30
+			Steel: 10
+
+^Artillery:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 40
+
+^AntiGroundMissile:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 90
+
+^FireWeapon:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 25
+
+^Explosion:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 25
+
+TurretGunFrance:
+	Inherits: TurretGun
+	ReloadDelay: 75
+	Range: 7c0
+	Warhead@1Dam: SpreadDamage
+		Spread: 0c256
+		Falloff: 100, 51, 37, 14, 5, 0
+		Damage: 23000
+	Projectile: Bullet
+		Speed: 468
+
+RussianTeslaZap:
+	Inherits: TeslaZap
+	Warhead@1Dam: SpreadDamage
+		Damage: 7500

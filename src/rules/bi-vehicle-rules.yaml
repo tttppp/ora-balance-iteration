@@ -1,0 +1,107 @@
+^Vehicle:
+	ExternalCondition@MGGSLOWED:
+		Condition: mgg-slowed
+	SpeedMultiplier:
+		Modifier: 55
+		RequiresCondition: mgg-slowed
+
+HARV:
+	Harvester:
+		SearchFromProcRadius: 9
+
+1TNK:
+	Armament:
+		PauseOnCondition: parachute
+	SpawnActorOnDeath:
+		Actor: 1TNK.Husk
+
+1TNK.Husk:
+	Inherits: ^Husk
+	Tooltip:
+		Name: actor-1tnk-husk-name
+	ThrowsParticle@turret:
+		Anim: turret
+	TransformOnCapture:
+		IntoActor: 1tnk
+	InfiltrateForTransform:
+		IntoActor: 1tnk
+	RenderSprites:
+		Image: 1tnk.destroyed
+
+4TNK:
+	Mobile:
+		Speed: 50
+
+QTNK:
+	Valued:
+		Cost: 1750
+	FireWarheads:
+		Weapons: MADTankThump
+		Interval: 15
+		StartCooldown: 5
+		RequiresCondition: deployed
+	FireWarheads@2:
+		Weapons: MADTankDetonate2
+		Interval: 64
+		StartCooldown: 5
+		RequiresCondition: deployed
+	Mobile:
+		Speed: 56
+		PauseOnCondition: deployed || being-captured
+	-Passenger:
+	-MadTank:
+	GrantConditionOnDeploy:
+		DeployedCondition: deployed
+	WithFacingSpriteBody:
+		RequiresCondition: !deployed
+	WithFacingSpriteBody@deployed:
+		RequiresCondition: deployed
+		Sequence: piston
+		Name: body2
+	WithRangeCircle:
+		Range: 9c0
+	SpawnActorOnDeath:
+		Actor: e1
+		RequiresCondition: deployed
+
+TTNK:
+	Mobile:
+		Locomotor: wheeled
+		Speed: 112
+		TurnSpeed: 32
+	RevealsShroud:
+		MinRange: 4c0
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+	Health:
+		HP: 30000
+
+MGG:
+	Valued:
+		Cost: 900
+	WithIdleOverlay@SPINNER:
+		PauseOnCondition: !deployed
+	CreatesShroud:
+		RequiresCondition: deployed
+	GrantConditionOnDeploy:
+		DeployedCondition: deployed
+	RenderShroudCircle:
+		RequiresCondition: deployed
+	ProximityExternalCondition:
+		Range: 7c0
+		Condition: mgg-slowed
+		ValidRelationships: Enemy
+		RequiresCondition: deployed
+
+CTNK:
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Mobile:
+		Locomotor: wheeled
+		TurnSpeed: 30
+	PortableChrono:
+		ChargeDelay: 180
+		MaxDistance: 14
+
+STNK:
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+

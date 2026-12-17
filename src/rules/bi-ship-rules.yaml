@@ -1,0 +1,70 @@
+^Ship:
+	ExternalCondition@MGGSLOWED:
+		Condition: mgg-slowed
+	SpeedMultiplier:
+		Modifier: 55
+		RequiresCondition: mgg-slowed
+
+SS:
+	Valued:
+		Cost: 750
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 24
+		Speed: 85
+	Targetable@UNDERWATER:
+		TargetTypes: WaterActor, Ship, Submarine, Repair
+	Cloak:
+		CloakDelay: 20
+		UncloakOn: Attack, Unload, Dock, Damage, Heal
+	DetectCloaked:
+		Range: 4c0
+	AttackTurreted:
+	Turreted:
+		TurnSpeed: 512
+	-AttackFrontal:
+
+MSUB:
+	Buildable:
+		Prerequisites: ~spen, dome, ~techlevel.high
+	Health:
+		HP: 50000
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 16
+	Targetable@UNDERWATER:
+		TargetTypes: WaterActor, Ship, Submarine, Repair
+	Cloak:
+		CloakDelay: 20
+		UncloakOn: Attack, Unload, Dock, Damage, Heal
+	DetectCloaked:
+		Range: 7c0
+
+DD:
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 24
+	Armament@SECONDARY:
+		Weapon: DDDepthCharge
+	DetectCloaked:
+		Range: 3c0
+
+CA:
+	Armor:
+		Type: Steel
+
+LST:
+	Armor:
+		Type: Steel
+	Cargo:
+		MaxWeight: 10
+
+PT:
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 24
+		Speed: 128

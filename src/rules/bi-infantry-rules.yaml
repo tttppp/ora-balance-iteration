@@ -1,0 +1,103 @@
+^Infantry:
+	Inherits@2: ^GainsExperienceInfantry
+	ExternalCondition@MGGSLOWED:
+		Condition: mgg-slowed
+	DetectCloaked:
+		DetectionTypes: Underwater, Cloak
+	SpeedMultiplier:
+		Modifier: 55
+		RequiresCondition: mgg-slowed
+
+DOG:
+	-ExternalCondition@MGGSLOWED:
+
+E4:
+	Buildable:
+		Prerequisites: ~infantry.ukraine, ~barr, ftur, ~techlevel.low
+	Valued:
+		Cost: 250
+	Health:
+		HP: 5000
+
+MECH:
+	Buildable:
+		Prerequisites: ~!infantry.germany, ~tent, fix, ~techlevel.medium
+		Description: actor-mech-override.description
+	Valued:
+		Cost: 250
+	Health:
+		HP: 6000
+	-Infiltrates:
+	-CaptureManager:
+	-Captures:
+
+MECH.Germany:
+	Inherits: MECH
+	Buildable:
+		Prerequisites: ~infantry.germany, ~tent, fix, ~techlevel.medium
+		Description: actor-mech-germany.description
+	Tooltip:
+		Name: actor-mech-germany.name
+	CaptureManager:
+	Captures:
+		CaptureTypes: husk
+		PlayerExperience: 10
+	Infiltrates:
+		Types: Husk
+		ValidRelationships: Ally
+		EnterCursor: goldwrench
+	RenderSprites:
+		Image: mech
+	WithDecoration@SUBFACTION:
+		Image: flags
+		Sequence: flag-ger
+		Palette: effect
+		Position: TopRight
+		ValidRelationships: Ally, Enemy, Neutral
+
+THF:
+	Valued:
+		Cost: 300
+
+SPY.England:
+	Valued:
+		Cost: 500
+	Infiltrates:
+		Types: SPY.England.Infiltrate, SpyInfiltrate
+	WithDecoration@SUBFACTION:
+		Image: flags
+		Sequence: flag-eng
+		Palette: effect
+		Position: TopRight
+		ValidRelationships: Ally, Neutral
+	WithDecoration@SUBFACTION_ENEMY:
+		Image: flags
+		Sequence: flag-eng
+		Palette: effect
+		Position: TopRight
+		ValidRelationships: Enemy
+		RequiresCondition: !disguise
+
+^CommandoSkull:
+	WithDecoration@COMMANDOSKULL:
+		Image: pips
+		Sequence: pip-skull
+		Palette: effect
+		Position: TopLeft
+		ValidRelationships: Ally, Enemy, Neutral
+
+SPY:
+	Inherits@COMMANDOSKULL: ^CommandoSkull
+	WithDecoration@COMMANDOSKULL:
+		RequiresCondition: tanyadisguise
+	Disguise:
+		DisguisedAsConditions:
+			e7: tanyadisguise
+
+SHOK:
+	Buildable:
+		Prerequisites: ~barr, dome, tsla, ~infantry.russia, ~techlevel.medium
+
+E7:
+	Inherits@COMMANDOSKULL: ^CommandoSkull
+

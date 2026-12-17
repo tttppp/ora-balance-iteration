@@ -1,0 +1,51 @@
+Vulcan:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 28
+	Warhead@4Dam_2: SpreadDamage
+		Versus:
+			Steel: 28
+	Warhead@5Dam_3: SpreadDamage
+		Versus:
+			Steel: 28
+	Warhead@7Dam_4: SpreadDamage
+		Versus:
+			Steel: 28
+	Warhead@9Dam_5: SpreadDamage
+		Versus:
+			Steel: 28
+	Warhead@11Dam_6: SpreadDamage
+		Versus:
+
+Grenade:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 25
+
+Flamer:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 20
+
+PortaTesla:
+	ReloadDelay: 160
+	Burst: 2
+	BurstDelays: 6
+	Warhead@1Dam: SpreadDamage
+		Damage: 2000
+
+Claw:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 10
+
+MandibleHeavy:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 35
+
+AntFireball:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 20
+

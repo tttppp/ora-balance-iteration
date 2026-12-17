@@ -1,0 +1,12 @@
+ParaBomb:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Wood: 50
+			Steel: 100
+	Range: 6c512
+	ReloadDelay: 6
+
+ChainGun.Yak:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 25

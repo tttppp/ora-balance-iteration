@@ -1,33 +1,3 @@
-^Infantry:
-	ExternalCondition@MGGSLOWED:
-		Condition: mgg-slowed
-	DetectCloaked:
-		DetectionTypes: Underwater, Cloak
-	SpeedMultiplier:
-		Modifier: 55
-		RequiresCondition: mgg-slowed
-
-^Vehicle:
-	ExternalCondition@MGGSLOWED:
-		Condition: mgg-slowed
-	SpeedMultiplier:
-		Modifier: 55
-		RequiresCondition: mgg-slowed
-
-^Plane:
-	ExternalCondition@MGGSLOWED:
-		Condition: mgg-slowed
-	SpeedMultiplier:
-		Modifier: 55
-		RequiresCondition: mgg-slowed
-
-^Ship:
-	ExternalCondition@MGGSLOWED:
-		Condition: mgg-slowed
-	SpeedMultiplier:
-		Modifier: 55
-		RequiresCondition: mgg-slowed
-
 ^FakeBuilding:
 	FireWarheadsOnDeath:
 		DamageThreshold: 50
@@ -92,50 +62,18 @@
 	-SpeedMultiplier@RANK-ELITE:
 	-ChangesHealth@ELITE:
 
-^Infantry:
-	Inherits@2: ^GainsExperienceInfantry
-
 ^InfantryExperienceHospitalOverrides:
 	-WithDecoration@RANK-3:
 
-^CommandoSkull:
-	WithDecoration@COMMANDOSKULL:
-		Image: pips
-		Sequence: pip-skull
-		Palette: effect
-		Position: TopLeft
-		ValidRelationships: Ally, Enemy, Neutral
+camera.spyplane:
+	DetectCloaked:
+		DetectionTypes: Underwater
+		Range: 10c0
 
-DOG:
-	-ExternalCondition@MGGSLOWED:
+powerproxy.sonarpulse:
+	SpawnActorPower:
+		ChargeInterval: 3250
 
-E7:
-	Inherits@COMMANDOSKULL: ^CommandoSkull
-
-SPY:
-	Inherits@COMMANDOSKULL: ^CommandoSkull
-	WithDecoration@COMMANDOSKULL:
-		RequiresCondition: tanyadisguise
-	Disguise:
-		DisguisedAsConditions:
-			e7: tanyadisguise
-
-MGG:
-	Valued:
-		Cost: 900
-	WithIdleOverlay@SPINNER:
-		PauseOnCondition: !deployed
-	CreatesShroud:
-		RequiresCondition: deployed
-	GrantConditionOnDeploy:
-		DeployedCondition: deployed
-	RenderShroudCircle:
-		RequiresCondition: deployed
-	ProximityExternalCondition:
-		Range: 7c0
-		Condition: mgg-slowed
-		ValidRelationships: Enemy
-		RequiresCondition: deployed
 
 GAP:
 	ProximityExternalCondition:
@@ -143,10 +81,6 @@ GAP:
 		Condition: mgg-slowed
 		ValidRelationships: Enemy
 		RequiresCondition: !disabled
-
-MIG:
-	Health:
-		HP: 11000
 
 TSLA:
 	Buildable:
@@ -385,223 +319,6 @@ MSLO:
 	Power:
 		Amount: -200
 
-SS:
-	Valued:
-		Cost: 750
-	Armor:
-		Type: Steel
-	Mobile:
-		TurnSpeed: 24
-		Speed: 85
-	Targetable@UNDERWATER:
-		TargetTypes: WaterActor, Ship, Submarine, Repair
-	Cloak:
-		CloakDelay: 20
-		UncloakOn: Attack, Unload, Dock, Damage, Heal
-	DetectCloaked:
-		Range: 4c0
-	AttackTurreted:
-	Turreted:
-		TurnSpeed: 512
-	-AttackFrontal:
-
-MSUB:
-	Buildable:
-		Prerequisites: ~spen, dome, ~techlevel.high
-	Health:
-		HP: 50000
-	Armor:
-		Type: Steel
-	Mobile:
-		TurnSpeed: 16
-	Targetable@UNDERWATER:
-		TargetTypes: WaterActor, Ship, Submarine, Repair
-	Cloak:
-		CloakDelay: 20
-		UncloakOn: Attack, Unload, Dock, Damage, Heal
-	DetectCloaked:
-		Range: 7c0
-
-DD:
-	Armor:
-		Type: Steel
-	Mobile:
-		TurnSpeed: 24
-	Armament@SECONDARY:
-		Weapon: DDDepthCharge
-	DetectCloaked:
-		Range: 3c0
-
-CA:
-	Armor:
-		Type: Steel
-
-LST:
-	Armor:
-		Type: Steel
-	Cargo:
-		MaxWeight: 10
-
-PT:
-	Armor:
-		Type: Steel
-	Mobile:
-		TurnSpeed: 24
-		Speed: 128
-
-SPEN:
-	Valued:
-		Cost: 600
-	Health:
-		HP: 75000
-	DetectCloaked:
-		Range: 6c0
-	InfiltrateForSupportPower:
-		Types: SpyInfiltrate, SPY.England.Infiltrate
-	Targetable:
-		TargetTypes: WaterActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate, SpyInfiltrate
-
-SYRD:
-	Valued:
-		Cost: 600
-	Health:
-		HP: 75000
-	DetectCloaked:
-		Range: 6c0
-	InfiltrateForSupportPower:
-		Types: SpyInfiltrate, SPY.England.Infiltrate
-	Targetable:
-		TargetTypes: WaterActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate, SpyInfiltrate
-
-ships.upgraded:
-	ProvidesPrerequisite:
-
-SYRF:
-	Valued:
-		Cost: 60
-
-SPEF:
-	Valued:
-		Cost: 60
-
-TENF:
-	Inherits@infiltrate: ^EnglishInfiltratableFake
-
-WEAF:
-	Inherits@infiltrate: ^EnglishInfiltratableFake
-
-camera.spyplane:
-	DetectCloaked:
-		DetectionTypes: Underwater
-		Range: 10c0
-
-powerproxy.sonarpulse:
-	SpawnActorPower:
-		ChargeInterval: 3250
-
-SONAR:
-	RevealsShroud:
-		Range: 10c0
-		Type: CenterPosition
-
-1TNK:
-	Armament:
-		PauseOnCondition: parachute
-	SpawnActorOnDeath:
-		Actor: 1TNK.Husk
-
-1TNK.Husk:
-	Inherits: ^Husk
-	Tooltip:
-		Name: actor-1tnk-husk-name
-	ThrowsParticle@turret:
-		Anim: turret
-	TransformOnCapture:
-		IntoActor: 1tnk
-	InfiltrateForTransform:
-		IntoActor: 1tnk
-	RenderSprites:
-		Image: 1tnk.destroyed
-
-HARV:
-	Harvester:
-		SearchFromProcRadius: 9
-
-TTNK:
-	Mobile:
-		Locomotor: wheeled
-		Speed: 112
-		TurnSpeed: 32
-	RevealsShroud:
-		MinRange: 4c0
-	RevealsShroud@GAPGEN:
-		Range: 4c0
-	Health:
-		HP: 30000
-
-4TNK:
-	Mobile:
-		Speed: 50
-
-SPY.England:
-	Valued:
-		Cost: 500
-	Infiltrates:
-		Types: SPY.England.Infiltrate, SpyInfiltrate
-	WithDecoration@SUBFACTION:
-		Image: flags
-		Sequence: flag-eng
-		Palette: effect
-		Position: TopRight
-		ValidRelationships: Ally, Neutral
-	WithDecoration@SUBFACTION_ENEMY:
-		Image: flags
-		Sequence: flag-eng
-		Palette: effect
-		Position: TopRight
-		ValidRelationships: Enemy
-		RequiresCondition: !disguise
-
-MECH:
-	Buildable:
-		Prerequisites: ~!infantry.germany, ~tent, fix, ~techlevel.medium
-		Description: actor-mech-override.description
-	Valued:
-		Cost: 250
-	Health:
-		HP: 6000
-	-Infiltrates:
-	-CaptureManager:
-	-Captures:
-
-MECH.Germany:
-	Inherits: MECH
-	Buildable:
-		Prerequisites: ~infantry.germany, ~tent, fix, ~techlevel.medium
-		Description: actor-mech-germany.description
-	Tooltip:
-		Name: actor-mech-germany.name
-	CaptureManager:
-	Captures:
-		CaptureTypes: husk
-		PlayerExperience: 10
-	Infiltrates:
-		Types: Husk
-		ValidRelationships: Ally
-		EnterCursor: goldwrench
-	RenderSprites:
-		Image: mech
-	WithDecoration@SUBFACTION:
-		Image: flags
-		Sequence: flag-ger
-		Palette: effect
-		Position: TopRight
-		ValidRelationships: Ally, Enemy, Neutral
-
-SHOK:
-	Buildable:
-		Prerequisites: ~barr, dome, tsla, ~infantry.russia, ~techlevel.medium
-
 WEAP:
 	InfiltrateForSupportPower:
 		Types: SPY.England.Infiltrate
@@ -668,74 +385,49 @@ SILO:
 	GivesBuildableArea:
 		AreaTypes: building, fake
 
-CTNK:
-	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
-	Mobile:
-		Locomotor: wheeled
-		TurnSpeed: 30
-	PortableChrono:
-		ChargeDelay: 180
-		MaxDistance: 14
-
-STNK:
-	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
-
-QTNK:
+SPEN:
 	Valued:
-		Cost: 1750
-	FireWarheads:
-		Weapons: MADTankThump
-		Interval: 15
-		StartCooldown: 5
-		RequiresCondition: deployed
-	FireWarheads@2:
-		Weapons: MADTankDetonate2
-		Interval: 64
-		StartCooldown: 5
-		RequiresCondition: deployed
-	Mobile:
-		Speed: 56
-		PauseOnCondition: deployed || being-captured
-	-Passenger:
-	-MadTank:
-	GrantConditionOnDeploy:
-		DeployedCondition: deployed
-	WithFacingSpriteBody:
-		RequiresCondition: !deployed
-	WithFacingSpriteBody@deployed:
-		RequiresCondition: deployed
-		Sequence: piston
-		Name: body2
-	WithRangeCircle:
-		Range: 9c0
-	SpawnActorOnDeath:
-		Actor: e1
-		RequiresCondition: deployed
-
-E4:
-	Buildable:
-		Prerequisites: ~infantry.ukraine, ~barr, ftur, ~techlevel.low
-	Valued:
-		Cost: 250
+		Cost: 600
 	Health:
-		HP: 5000
+		HP: 75000
+	DetectCloaked:
+		Range: 6c0
+	InfiltrateForSupportPower:
+		Types: SpyInfiltrate, SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: WaterActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate, SpyInfiltrate
 
-THF:
+SYRD:
 	Valued:
-		Cost: 300
+		Cost: 600
+	Health:
+		HP: 75000
+	DetectCloaked:
+		Range: 6c0
+	InfiltrateForSupportPower:
+		Types: SpyInfiltrate, SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: WaterActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate, SpyInfiltrate
 
-MH60:
-	Aircraft:
-		Speed: 113
+ships.upgraded:
+	ProvidesPrerequisite:
 
-HIND:
-	Aircraft:
-		Speed: 113
+SYRF:
+	Valued:
+		Cost: 60
 
-BADR:
-	Aircraft:
-		Speed: 260
+SPEF:
+	Valued:
+		Cost: 60
 
-BADR.Bomber:
-	AmmoPool:
-		Ammo: 9
+TENF:
+	Inherits@infiltrate: ^EnglishInfiltratableFake
+
+WEAF:
+	Inherits@infiltrate: ^EnglishInfiltratableFake
+
+SONAR:
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+

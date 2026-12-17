@@ -1,0 +1,80 @@
+2Inch:
+	InvalidTargets: Submarine
+	Warhead@1Dam: SpreadDamage
+		Damage: 3500
+		Versus:
+			Steel: 105
+	Range: 5c0
+
+8Inch:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			None: 100
+			Light: 75
+			Heavy: 35
+			Steel: 40
+	InvalidTargets: Submarine
+	Projectile: Bullet
+		Speed: 215
+
+DepthCharge:
+	ReloadDelay: 100
+	Range: 6c0
+	ValidTargets: Underwater, Submarine
+	Projectile: Bullet
+		Speed: 148
+		Inaccuracy: 1c0
+	Warhead@1Dam: SpreadDamage
+		Spread: 256
+		Damage: 6000
+		Versus:
+			Steel: 100
+
+DDDepthCharge:
+	Inherits: DepthCharge
+	Burst: 3
+	ReloadDelay: 150
+
+Maverick:
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 115
+
+HellfireAG:
+	ReloadDelay: 28
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Steel: 105
+
+Stinger:
+	Warhead@1Dam: SpreadDamage
+		Damage: 2500
+		Versus:
+			Wood: 66
+			Heavy: 100
+			Steel: 100
+	InvalidTargets: Submarine
+	Range: 8c0
+
+StingerAA:
+	Warhead@1Dam: SpreadDamage
+		Damage: 1450
+
+TorpTube:
+	Projectile: Missile
+		Jammable: False
+		Speed: 140
+		HorizontalRateOfTurn: 0
+	Warhead@1Dam: SpreadDamage
+		Spread: 320
+		Versus:
+			Wood: 35
+			Steel: 65
+
+SubMissile:
+	InvalidTargets: Submarine
+	ReloadDelay: 250
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Heavy: 38
+			Steel: 48
