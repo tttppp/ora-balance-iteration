@@ -1,34 +1,34 @@
 pips:
 	pip-skull:
-		Filename: pip-skull.shp
+		Filename: assets/pip-skull.shp
 		Offset: -2, 0
 
 flags:
 	flag-eng:
-		Filename: bi-flag-eng.shp
+		Filename: assets/bi-flag-eng.shp
 		Offset: 2, 2
 	flag-fra:
-		Filename: bi-flag-fra.shp
+		Filename: assets/bi-flag-fra.shp
 		Offset: -2, 6
 	flag-ger:
-		Filename: bi-flag-ger.shp
+		Filename: assets/bi-flag-ger.shp
 		Offset: 2, 2
 	flag-rus:
-		Filename: bi-flag-rus.shp
+		Filename: assets/bi-flag-rus.shp
 		Offset: -2, 6
 	flag-ukr:
-		Filename: bi-flag-ukr.shp
+		Filename: assets/bi-flag-ukr.shp
 		Offset: -2, 6
 
 icon:
 	gpsactive:
-		Filename: gpssactiveicon.shp
+		Filename: assets/gpssactiveicon.shp
 	paratank:
-		Filename: tankdropicon.shp
+		Filename: assets/tankdropicon.shp
 
 beacon:
 	paratank:
-		Filename: tankdropbeacon.shp
+		Filename: assets/tankdropbeacon.shp
 		Length: *
 		Offset: 0, -42
 
