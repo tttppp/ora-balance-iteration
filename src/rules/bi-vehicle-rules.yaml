@@ -98,9 +98,11 @@ CTNK:
 	Mobile:
 		Locomotor: wheeled
 		TurnSpeed: 30
+	Health:
+		HP: 45000
 	PortableChrono:
 		ChargeDelay: 180
-		MaxDistance: 14
+		MaxDistance: 16
 
 STNK:
 	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove

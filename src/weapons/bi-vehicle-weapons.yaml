@@ -29,6 +29,7 @@ SCUD:
 			Steel: 64
 
 TTankZap:
+	ReloadDelay: 100
 	Warhead@1Dam: SpreadDamage
 		Versus:
 			Heavy: 120
@@ -89,19 +90,26 @@ MGGSlowdown:
 		ValidTargets: Infantry, Vehicle, WaterActor
 
 APTusk:
-	ReloadDelay: 50
+	ReloadDelay: 60
 	ValidTargets: Ground, Water, GroundActor, WaterActor, AirborneActor
 	Warhead@1Dam: SpreadDamage
 		ValidTargets: GroundActor, WaterActor, AirborneActor
 		Damage: 4286
 		Versus:
-			Light: 45
+			Light: 67
+			Heavy: 120
+			None: 14
 	Projectile: Missile
-		Speed: 388
-		HorizontalRateOfTurn: 62
+		Speed: 398
+		HorizontalRateOfTurn: 72
+		RangeLimit: 11c0
 
 APTusk.stnk:
 	ReloadDelay: 145
 	Burst: 3
 	BurstDelays: 10
-
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Light: 45
+			Heavy: 100
+			None: 10

@@ -28,6 +28,20 @@ effectively.
 ##### Tesla Tank vision 7c0 (up from 6c0)
 See above.
 
+#### T3 changes
+##### Chrono Tank health 45000 (up from 40000), teleport distance 16c0 (up from 14c0), missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204), reload delay 60 (up from 50), none damage 14 (up from 10), light damage 67 (up from 45), heavy damage 120 (up from 100)
+They were generally still underperforming at everything. Projectile speed
+increases are to ensure they can reliably target planes, and anti-heavy
+buff lets them kill harvesters in 6 instead of 7 shots, and its anti-air
+capabilities now match the Longbow.
+
+##### Phase transport missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204)
+To fix unreliable anti-air.
+
+##### Tesla Tank reload delay 100 (down from 120)
+It was always inordinately long, and their DPS was lagging behind
+especially compared to the new chrono tanks.
+
 ## 5.10.0
 ##### Fake production structures can only be infiltrated by British spies
 Fix a bug where non-British spies could distinguish between fakes and real buildings by cursor. This only affects Fake Tent and Fake War Factory, since there is no fake helipad and Naval Yard and Sub Pen can be infiltrated by all spies (for sonar pulse).
