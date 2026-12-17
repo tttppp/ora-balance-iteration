@@ -3,6 +3,31 @@
 The rationale behind the changes in each release is given in this file,
 along with comments from players to back it up.
 
+## 6.0.0
+#### Vision overhaul
+##### Dog vision 7c0 (up from 5c0)
+Soviets lack a scouting unit on par with the ranger. This may help
+somewhat.
+
+##### Rifleman vision 5c0 (up from 4c0), vision in shroud 4c0
+There has been a lot of discussion about this, past and present. In short,
+maps have steadily gotten bigger while unit vision cones have not, leading
+to vision starvation. These changes aim to address this issue.
+
+##### Flak Truck vision 7c0 (up from 6c0)
+See above.
+
+##### Ranger vision 7c0 (up from 6c0)
+See above.
+
+##### Chrono Tank vision 7c0 (up from 6c0)
+In order to be an effective harrssment unit, chrono tanks need enough
+vision both to see approaching threats and to target at their targets
+effectively.
+
+##### Tesla Tank vision 7c0 (up from 6c0)
+See above.
+
 ## 5.10.0
 ##### Fake production structures can only be infiltrated by British spies
 Fix a bug where non-British spies could distinguish between fakes and real buildings by cursor. This only affects Fake Tent and Fake War Factory, since there is no fake helipad and Naval Yard and Sub Pen can be infiltrated by all spies (for sonar pulse).

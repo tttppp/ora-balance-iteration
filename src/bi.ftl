@@ -116,15 +116,17 @@ briefing =
         • Fake Sub pen/Shipyard cost 60 (down from 80/100)
 
       • T1 changes:
-        • Rifleman light damage 30 (down from 40)
+        • Rifleman light damage 30 (down from 40), vision 5c0 (up from 4c0)
         • Technician light damage 30 (down from 40)
         • Silo has build radius
-        • Dog is not slowed by Gap Generator/Mobile Gap Generator
+        • Dog is not slowed by Gap Generator/Mobile Gap Generator, vision 7c0 (up from 5c512)
+        • Ranger vision 7c0 (up from 6c0)
         • Light Tank leaves husk
         • Mechanic cost 250 (down from 500), health 6000 (down from 8000), can no longer capture husks
         • Camo pillbox built only by England, replaces Pillbox, cost 600 (down from 750)
         • Fake buildings health 50% of original (up from 30%), vision 4c0 (up from 1c0)
         • German Mechanic based on Mechanic, Germany only, can capture husks
+        • Flak Truck vision 7c0 (up from 6c0)
         • Russian Tesla Coil based on Tesla Coil, Russia only, burst 4 (up from 3), damage 7500 (down from 10000)
         • Flamethrower built only by Ukraine, cost 250 (down from 300), health 5000 (up from 4000)
 
@@ -148,9 +150,9 @@ briefing =
         • Longbow anti-ground reload delay 28 (down from 30)
         • Mobile Gap Generator cost 900 (down from 1000), slows enemy units in shroud to 55%
         • Phase Transport can target air, burst 3 with delay 10 (up from 1), damage 4286 (down from 5000), light damage 45 (up from 34), reload delay 145 (from 100), missile speed 388 (up from 298), missile turn rate 62 (up from 40)
-        • Chrono Tank can target air, turn speed 30 (up from 20), chronoshift cooldown 180 (down from 240), chronoshift range 14 (up from 12), damage 4286 (down from 5000), light damage 45 (up from 34), reload delay 50 (down from 60), missile speed 388 (up from 298), missile turn rate 62 (up from 40), cannot crush infantry
+        • Chrono Tank can target air, turn speed 30 (up from 20), chronoshift cooldown 180 (down from 240), chronoshift range 14 (up from 12), damage 4286 (down from 5000), light damage 45 (up from 34), reload delay 50 (down from 60), missile speed 388 (up from 298), missile turn rate 62 (up from 40), cannot crush infantry, vision 7c0 (up from 6c0)
         • Mammoth speed 50 (up from 43)
         • MAD Tank can be undeployed and redeployed, cost 1750 (down from 2000), speed 56 (up from 46), damage 4000 (none: 0, wood: 25) (instead of percentage), prones infantry in range, range 9c0 (up from 7c0)
         • Mig health 11000 (up from 8000)
         • Missile Sub health 50000 (up from 40000)
-        • Tesla Tank speed 112 (up from 92), turn speed 32 (up from 20), cannot crush infantry, damage vs heavy 120 (up from 100), HP 30000 (down from 40000), vision in Gap Generator shroud 4c0 (down from 6c0)
+        • Tesla Tank speed 112 (up from 92), turn speed 32 (up from 20), cannot crush infantry, damage vs heavy 120 (up from 100), HP 30000 (down from 40000), vision in Gap Generator shroud 4c0 (down from 6c0), vision 7c0 (up from 6c0)

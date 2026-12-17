@@ -1,0 +1,41 @@
+DOG:
+	RevealsShroud:
+		Range: 7c0
+
+E1:
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 5c0
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+
+FTRK:
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 7c0
+		RevealGeneratedShroud: False
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+
+JEEP:
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 8c0
+	RevealsShroud@GAPGEN:
+		Range: 5c0
+
+CTNK:
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 7c0
+		RevealGeneratedShroud: False
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+
+TTNK:
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 7c0
+		RevealGeneratedShroud: False
+	RevealsShroud@GAPGEN:
+		Range: 4c0

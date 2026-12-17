@@ -1,4 +1,4 @@
-Rules: rules/bi-balance-rules.yaml, rules/bi-infantry-rules.yaml, rules/bi-vehicle-rules.yaml, rules/bi-aircraft-rules.yaml, rules/bi-ship-rules.yaml, bi-lobby-rules.yaml, bi-briefing-rules.yaml
+Rules: rules/bi-balance-rules.yaml, rules/bi-infantry-rules.yaml, rules/bi-vehicle-rules.yaml, rules/bi-aircraft-rules.yaml, rules/bi-ship-rules.yaml, rules/bi-vision-rules.yaml, bi-lobby-rules.yaml, bi-briefing-rules.yaml
 
 Weapons: weapons/bi-weapons.yaml, weapons/bi-aircraft-weapons.yaml, weapons/bi-infantry-weapons.yaml, weapons/bi-ship-weapons.yaml, weapons/bi-vehicle-weapons.yaml
 
