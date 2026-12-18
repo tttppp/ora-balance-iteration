@@ -9,6 +9,13 @@ HARV:
 	Harvester:
 		SearchFromProcRadius: 9
 
+TRUK:
+	Health:
+		HP: 18000
+	Mobile:
+		Speed: 103
+
+
 1TNK:
 	Armament:
 		PauseOnCondition: parachute

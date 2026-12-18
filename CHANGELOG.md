@@ -5,20 +5,22 @@ along with comments from players to back it up.
 
 ## 6.0.0
 #### Vision overhaul
+There has been a lot of discussion about this, past and present. In short,
+maps have steadily gotten bigger while unit vision cones have not, leading
+to vision starvation. These changes aim to address this issue.
+
 ##### Dog vision 7c0 (up from 5c0)
 Soviets lack a scouting unit on par with the ranger. This may help
 somewhat.
 
 ##### Rifleman vision 5c0 (up from 4c0), vision in shroud 4c0
-There has been a lot of discussion about this, past and present. In short,
-maps have steadily gotten bigger while unit vision cones have not, leading
-to vision starvation. These changes aim to address this issue.
+Rifle scouts will be more effective on larger maps.
 
 ##### Flak Truck vision 7c0 (up from 6c0)
-See above.
+Soviet scouting vehicle buff.
 
-##### Ranger vision 7c0 (up from 6c0)
-See above.
+##### Ranger vision 8c0 (up from 7c0)
+To match the Flak Truck.
 
 ##### Chrono Tank vision 7c0 (up from 6c0)
 In order to be an effective harrssment unit, chrono tanks need enough
@@ -26,9 +28,31 @@ vision both to see approaching threats and to target at their targets
 effectively.
 
 ##### Tesla Tank vision 7c0 (up from 6c0)
-See above.
+As above.
+
+#### Production overhaul
+The main goal is to make a barracks-skip build advantageous and less risky
+in 1v1, as well as to generally buff 1-refinery builds.
+
+##### Barracks cost 700 (up from 500), health 84000 (up from 60000)
+Since they cost more and take longer to build, skipping the barracks saves
+much more time and money than it used to.
+
+##### War Factory cost 1700 (down from 2000), health 127500 (down from 150000), comes with Supply Truck
+If the supply truck is immediately used, then a rax-ref-wf build barely
+does not stall (including a safety defense as well as early light vehicle).
+A double-ref player can also build six more rifles or three more rockets
+in case of a raxskip light vehicle spam build. The supply truck and also
+be used sparingly to tank; losing it would however donate $500 to the
+opponent, so not too much use is expected.
 
 #### T1 changes
+##### Supply Truck health 18000 (up from 11000), speed 103 (down from 113)
+Since it comes for free, double ref players (who are in no short supply of
+cash) can use it as an actually fairly-decent tanking unit; it now has a
+bit more health than a flak truck while being slightly slower, and if the
+battle is won the cost can be reclaimed by picking the money crate up.
+
 ##### German Mechanic restores husk to 50% (up from 15%)
 The captured tanks are now immediately useful in battle, instead of
 needing to be sent back to repair which costs even more time and clicks.

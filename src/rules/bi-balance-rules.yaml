@@ -80,6 +80,28 @@ powerproxy.sonarpulse:
 	SpawnActorPower:
 		ChargeInterval: 3250
 
+BARR:
+	Valued:
+		Cost: 700
+	Health:
+		HP: 84000
+
+TENT:
+	Valued:
+		Cost: 700
+	Health:
+		HP: 84000
+
+WEAP:
+	Valued:
+		Cost: 1700
+	Health:
+		HP: 127500
+	FreeActor:
+		Actor: TRUK
+		SpawnOffset: 1,2
+		Facing: 512
+
 GAP:
 	ProximityExternalCondition:
 		Range: 6c0
