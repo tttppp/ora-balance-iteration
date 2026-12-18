@@ -125,7 +125,7 @@ briefing =
         • Mechanic cost 250 (down from 500), health 6000 (down from 8000), can no longer capture husks
         • Camo pillbox built only by England, replaces Pillbox, cost 600 (down from 750)
         • Fake buildings health 50% of original (up from 30%), vision 4c0 (up from 1c0)
-        • German Mechanic based on Mechanic, Germany only, can capture husks
+        • German Mechanic based on Mechanic, Germany only, can capture husks, restores husk to 50% health (up from 15%)
         • Flak Truck vision 7c0 (up from 6c0)
         • Russian Tesla Coil based on Tesla Coil, Russia only, burst 4 (up from 3), damage 7500 (down from 10000)
         • Flamethrower built only by Ukraine, cost 250 (down from 300), health 5000 (up from 4000)

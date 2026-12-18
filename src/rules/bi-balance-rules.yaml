@@ -65,6 +65,12 @@
 ^InfantryExperienceHospitalOverrides:
 	-WithDecoration@RANK-3:
 
+^Husk:
+	TransformOnCapture:
+		ForceHealthPercentage: 50
+	InfiltrateForTransform:
+		ForceHealthPercentage: 50
+
 camera.spyplane:
 	DetectCloaked:
 		DetectionTypes: Underwater
@@ -73,7 +79,6 @@ camera.spyplane:
 powerproxy.sonarpulse:
 	SpawnActorPower:
 		ChargeInterval: 3250
-
 
 GAP:
 	ProximityExternalCondition:

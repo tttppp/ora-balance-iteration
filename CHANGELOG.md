@@ -28,6 +28,11 @@ effectively.
 ##### Tesla Tank vision 7c0 (up from 6c0)
 See above.
 
+#### T1 changes
+##### German Mechanic restores husk to 50% (up from 15%)
+The captured tanks are now immediately useful in battle, instead of
+needing to be sent back to repair which costs even more time and clicks.
+
 #### T3 changes
 ##### Chrono Tank health 45000 (up from 40000), teleport distance 16c0 (up from 14c0), missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204), reload delay 60 (up from 50), none damage 14 (up from 10), light damage 67 (up from 45), heavy damage 120 (up from 100)
 They were generally still underperforming at everything. Projectile speed
