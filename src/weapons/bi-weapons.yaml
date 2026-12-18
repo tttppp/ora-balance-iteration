@@ -35,7 +35,7 @@ TurretGunFrance:
 	Range: 7c0
 	Warhead@1Dam: SpreadDamage
 		Spread: 0c256
-		Falloff: 100, 51, 37, 14, 5, 0
+		Falloff: 100, 55, 30, 17, 9, 5, 0
 		Damage: 23000
 	Projectile: Bullet
 		Speed: 468

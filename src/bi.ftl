@@ -138,7 +138,7 @@ briefing =
         • British Spy cost 500 (up from 250)
         • Artillery range 11c0 (down from 12c0), minimum range 3c0 (down from 4c0)
         • Blackhawk speed 113 (up from 112)
-        • French Turret based on Turret, France only, power 60 (up from 40), damage 23000 (up from 4000), spread 256 (up from 128), falloff [100, 51, 37, 14, 5, 0] (from [100, 37, 14, 5, 0]), range 7c0 (up from 6c512), turn speed 12 (down from 48), reload delay 75 (up from 30), bullet speed 468 (down from 682)
+        • French Turret based on Turret, France only, power 60 (up from 40), damage 23000 (up from 4000), spread 256 (up from 128), falloff [100, 55, 30, 17, 9, 5, 0] (from [100, 37, 14, 5, 0]), range 7c0 (up from 6c512), turn speed 12 (down from 48), reload delay 75 (up from 30), bullet speed 468 (down from 682)
         • Tank Drop available from Helipad for Germany, cooldown 4min, badger speed 260, cordon 14c0
         • Thief cost 300 (down from 500)
         • V2 Rocket Launcher cost 1000 (up from 900), range 12c0 (up from 10c0), reload delay 275 (up from 210), missile speed 240 (up from 170), falloff 1000, 565, 319, 180, 102, 57, 33, 0 (from 1000, 368, 135, 50, 18, 7, 0), heavy damage 52 (up from 40)

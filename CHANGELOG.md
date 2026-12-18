@@ -69,6 +69,9 @@ damage has been tweaked to two-shot medium tanks and defenses; however,
 repairing a defense will make it take three shots if only a single V2 is
 used.
 
+##### French Turret falloff 100, 55, 30, 17, 9, 5, 0 (from 100, 51, 37, 14, 5, 0)
+Fixed the falloff values to follow an exponential decay.
+
 #### T3 changes
 ##### Chrono Tank health 45000 (up from 40000), teleport distance 16c0 (up from 14c0), missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204), reload delay 60 (up from 50), none damage 14 (up from 10), light damage 67 (up from 45), heavy damage 120 (up from 100)
 They were generally still underperforming at everything. Projectile speed
