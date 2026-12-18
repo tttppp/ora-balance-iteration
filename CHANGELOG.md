@@ -46,6 +46,15 @@ in case of a raxskip light vehicle spam build. The supply truck and also
 be used sparingly to tank; losing it would however donate $500 to the
 opponent, so not too much use is expected.
 
+#### General changes
+##### Veterancy easier to obtain, elite rank slightly nerfed
+This is to make single unit micro and preservation more rewarding.
+Particularly, vet 1 is achieved on 150 experience and elite on 450 for non-
+infantry, and 200/600 respectively for infantry. This makes sense since
+infantry also need to work harder for promotions in real life militaries
+since there is so much competition. Gameplay-wise this prevents too much
+snowballing on infantry; their veteran bonuses were also nerfed.
+
 #### T1 changes
 ##### Supply Truck health 18000 (up from 11000), speed 103 (down from 113)
 Since it comes for free, double ref players (who are in no short supply of

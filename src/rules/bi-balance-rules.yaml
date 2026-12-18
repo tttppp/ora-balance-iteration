@@ -14,7 +14,13 @@
 ^GainsExperience:
 	GainsExperience:
 		Conditions:
+			-200:
+			-400:
+			-800:
 			-1600:
+			150: rank-veteran
+			250: rank-veteran
+			450: rank-veteran
 	GrantCondition@RANK-ELITE:
 		RequiresCondition: rank-veteran >= 3
 	DamageMultiplier@RANK-1:
@@ -23,7 +29,7 @@
 		Modifier: 83
 	-DamageMultiplier@RANK-3:
 	DamageMultiplier@RANK-ELITE:
-		Modifier: 67
+		Modifier: 70
 	FirepowerMultiplier@RANK-1:
 		Modifier: 110
 	FirepowerMultiplier@RANK-2:
@@ -36,27 +42,36 @@
 	-ReloadDelayMultiplier@RANK-2:
 	-ReloadDelayMultiplier@RANK-3:
 	ReloadDelayMultiplier@RANK-ELITE:
-		Modifier: 50
+		Modifier: 70
 	ChangesHealth@ELITE:
-		Delay: 75
+		Delay: 23
+		PercentageStep: 1
 		DamageCooldown: 0
 	-WithDecoration@RANK-3:
 
 ^GainsExperienceInfantry:
 	Inherits@GainsExperience: ^GainsExperience
+		Conditions:
+			-150:
+			-250:
+			-450:
+			200: rank-veteran
+			400: rank-veteran
+			600: rank-veteran
 	DamageMultiplier@RANK-1:
-		Modifier: 95
+		Modifier: 96
 	DamageMultiplier@RANK-2:
-		Modifier: 91
+		Modifier: 92
 	DamageMultiplier@RANK-ELITE:
-		Modifier: 87
+		Modifier: 90
 	FirepowerMultiplier@RANK-1:
-		Modifier: 105
+		Modifier: 103
 	FirepowerMultiplier@RANK-2:
-		Modifier: 110
+		Modifier: 106
 	FirepowerMultiplier@RANK-ELITE:
-		Modifier: 115
-	-ReloadDelayMultiplier@RANK-ELITE:
+		Modifier: 110
+	ReloadDelayMultiplier@RANK-ELITE:
+		Modifier: 90
 	-SpeedMultiplier@RANK-1:
 	-SpeedMultiplier@RANK-2:
 	-SpeedMultiplier@RANK-ELITE:
