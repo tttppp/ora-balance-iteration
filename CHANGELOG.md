@@ -57,6 +57,18 @@ battle is won the cost can be reclaimed by picking the money crate up.
 The captured tanks are now immediately useful in battle, instead of
 needing to be sent back to repair which costs even more time and clicks.
 
+#### T2 changes
+##### Artillery range 11c0 (down from 12c0), minimum range 3c0 (down from 4c0)
+A puny howitzer somehow had more range than a missile launcher. Fixed.
+
+##### V2 Rocket Launcher cost 1000 (up from 900), range 12c0 (up from 10c0), reload delay 275 (up from 210), missile speed 240 (up from 170), falloff 1000, 565, 319, 180, 102, 57, 33, 0 (from 1000, 368, 135, 50, 18, 7, 0), heavy damage 52 (up from 40)
+Previous attempted reworks had tried to make this unit "easier" to use by
+decreasing the reload delay. Here we take the opposite approach, leaning
+into the extreme burst traded off with a miss being punishing. Anti-heavy
+damage has been tweaked to two-shot medium tanks and defenses; however,
+repairing a defense will make it take three shots if only a single V2 is
+used.
+
 #### T3 changes
 ##### Chrono Tank health 45000 (up from 40000), teleport distance 16c0 (up from 14c0), missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204), reload delay 60 (up from 50), none damage 14 (up from 10), light damage 67 (up from 45), heavy damage 120 (up from 100)
 They were generally still underperforming at everything. Projectile speed

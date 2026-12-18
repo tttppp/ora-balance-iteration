@@ -35,6 +35,10 @@ TRUK:
 	RenderSprites:
 		Image: 1tnk.destroyed
 
+V2RL:
+	Valued:
+		Cost: 1000
+
 4TNK:
 	Mobile:
 		Speed: 50

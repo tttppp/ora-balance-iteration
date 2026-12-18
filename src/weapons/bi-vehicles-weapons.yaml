@@ -23,9 +23,19 @@ FLAK-23-AG:
 		Versus:
 			Steel: 77
 
+155mm:
+	MinRange: 3c0
+	Range: 11c0
+
 SCUD:
+	Range: 12c0
+	ReloadDelay: 275
+	Projectile: Bullet
+		Speed: 240
 	Warhead@1Dam: SpreadDamage
+		Falloff: 1000, 565, 319, 180, 102, 57, 33, 0
 		Versus:
+			Heavy: 52
 			Steel: 64
 
 TTankZap:
