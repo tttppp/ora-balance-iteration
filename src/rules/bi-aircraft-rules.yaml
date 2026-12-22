@@ -24,3 +24,5 @@ HIND:
 MIG:
 	Health:
 		HP: 11000
+	AmmoPool:
+		Ammo: 4

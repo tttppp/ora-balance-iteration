@@ -10,3 +10,8 @@ ChainGun.Yak:
 	Warhead@1Dam: SpreadDamage
 		Versus:
 			Steel: 25
+
+Maverick:
+	Range: 8c0
+	Warhead@1Dam: SpreadDamage
+		Damage: 14000

@@ -90,6 +90,10 @@ capabilities now match the Longbow.
 ##### Phase transport missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204)
 To fix unreliable anti-air.
 
+##### MiG ammo pool 4 (down from 8), damange 14000 (up from 7000), range 8c0 (down from 9c0)
+Try to lower the micro floor of this unit so it is more useable in busy
+games and not a huge attention sink.
+
 ##### Tesla Tank reload delay 100 (down from 120)
 It was always inordinately long, and their DPS was lagging behind
 especially compared to the new chrono tanks.
