@@ -15,6 +15,7 @@
 	GainsExperience:
 		Conditions:
 			-200:
+			-400:
 			-800:
 			-1600:
 			150: rank-veteran
