@@ -1,6 +1,6 @@
-Rules: rules/bi-balance-rules.yaml, rules/bi-infantry-rules.yaml, rules/bi-vehicles-rules.yaml, rules/bi-aircraft-rules.yaml, rules/bi-ships-rules.yaml, rules/bi-vision-rules.yaml, bi-lobby-rules.yaml, bi-briefing-rules.yaml
+Rules: bi-balance-rules/others.yaml, bi-balance-rules/infantry.yaml, bi-balance-rules/vehicles.yaml, bi-balance-rules/aircraft.yaml, bi-balance-rules/ships.yaml, bi-balance-rules/vision.yaml, bi-lobby-rules.yaml, bi-briefing-rules.yaml
 
-Weapons: weapons/bi-weapons.yaml, weapons/bi-aircraft-weapons.yaml, weapons/bi-infantry-weapons.yaml, weapons/bi-ships-weapons.yaml, weapons/bi-vehicles-weapons.yaml
+Weapons: bi-weapons/others.yaml, bi-weapons/aircraft.yaml, bi-weapons/infantry.yaml, bi-weapons/ships.yaml, bi-weapons/vehicles.yaml
 
 Sequences: bi-sequences.yaml
 
