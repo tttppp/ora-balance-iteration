@@ -31,7 +31,7 @@
 	-FirepowerMultiplier@RANK-ELITE:
 	-DamageMultiplier@RANK-1:
 	DamageMultiplier@RANK-2:
-		Modifier: 70
+		Modifier: 68
 	-DamageMultiplier@RANK-3:
 	-DamageMultiplier@RANK-ELITE:
 	SpeedMultiplier@RANK-2:
@@ -43,7 +43,7 @@
 		RequiresCondition: rank-veteran >= 3
 		Modifier: 60
 	ChangesHealth@ELITE:
-		Delay: 23
+		Delay: 21
 		PercentageStep: 1
 		DamageCooldown: 0
 	-WithDecoration@RANK-3:
@@ -51,9 +51,9 @@
 ^GainsExperienceInfantry:
 	Inherits@GainsExperience: ^GainsExperience
 	FirepowerMultiplier@RANK-1:
-		Modifier: 110
+		Modifier: 114
 	DamageMultiplier@RANK-2:
-		Modifier: 90
+		Modifier: 88
 	ReloadDelayMultiplier@RANK-ELITE:
 		Modifier: 90
 	-SpeedMultiplier@RANK-1:
