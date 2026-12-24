@@ -15,7 +15,6 @@ TRUK:
 	Mobile:
 		Speed: 103
 
-
 1TNK:
 	Armament:
 		PauseOnCondition: parachute
