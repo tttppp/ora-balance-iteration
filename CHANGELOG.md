@@ -17,6 +17,10 @@ somewhat.
 Rifle scouts will be more effective on larger maps. Other infantry do not
 get the vision boost.
 
+##### Tanya vision 5c0 (up from 4c0)
+If rifles have more vision, Tanya definitely needs it to not get
+absolutely destroyed.
+
 ##### Flak Truck vision 7c0 (up from 6c0)
 Soviet scouting vehicle buff.
 

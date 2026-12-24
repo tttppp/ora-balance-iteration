@@ -147,7 +147,7 @@ briefing =
         • Parabomb badger speed 260 (up from 180), cordon 14c0 (up from 5c0)
 
       • T3 changes
-        • Tanya has a skull icon
+        • Tanya has a skull icon, vision 5c0 (up from 4c0)
         • Missile Silo charge 6min (down from 9min), power 200 (up from 150)
         • Gap Generator slows all enemy units in shroud to 55%
         • Advanced chronosphere replaces Chronosphere for all Allies

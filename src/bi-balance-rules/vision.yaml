@@ -9,6 +9,13 @@ E1:
 	RevealsShroud@GAPGEN:
 		Range: 4c0
 
+E7:
+	RevealsShroud:
+		MinRange: 4c0
+		Range: 5c0
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+
 FTRK:
 	RevealsShroud:
 		Range: 7c0
