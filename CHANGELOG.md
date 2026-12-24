@@ -27,6 +27,18 @@ Soviet scouting vehicle buff.
 ##### Ranger vision 8c0 (up from 7c0)
 To match the Flak Truck.
 
+##### Light tank vision 6c0 (up from 5c0)
+As above.
+
+##### Medium tank vision 6c512 (up from 6c0)
+A slight increase just to stay above light tanks.
+
+##### Heavy tank vision 6c512 (up from 6c0)
+As above.
+
+##### Mammoth tank vision 6c512 (up from 6c0)
+As above.
+
 ##### Chrono Tank vision 7c0 (up from 6c0)
 In order to be an effective harrssment unit, chrono tanks need enough
 vision both to see approaching threats and to target at their targets
