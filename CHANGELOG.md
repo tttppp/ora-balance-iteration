@@ -13,8 +13,9 @@ to vision starvation. These changes aim to address this issue.
 Soviets lack a scouting unit on par with the ranger. This may help
 somewhat.
 
-##### Rifleman vision 5c0 (up from 4c0), vision in shroud 4c0
-Rifle scouts will be more effective on larger maps.
+##### Rifleman vision 5c0 (up from 4c0)
+Rifle scouts will be more effective on larger maps. Other infantry do not
+get the vision boost.
 
 ##### Flak Truck vision 7c0 (up from 6c0)
 Soviet scouting vehicle buff.
