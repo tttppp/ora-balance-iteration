@@ -160,6 +160,6 @@ briefing =
         • Chrono Tank can target air, turn speed 30 (up from 20), chronoshift cooldown 180 (down from 240), chronoshift range 16 (up from 12), damage 4286 (down from 5000), none damage 14 (up from 10), light damage 67 (up from 34), heavy damage 120 (up from 100), missile speed 398 (up from 298), missile turn rate 72 (up from 40), missile range limit 11c0 (up from 7c204), cannot crush infantry, vision 7c0 (up from 6c0), health 45000 (up from 40000)
         • Mammoth speed 50 (up from 43), visio 6c512 (up from 6c0)
         • MAD Tank can be undeployed and redeployed, cost 1750 (down from 2000), speed 56 (up from 46), damage 4000 (none: 0, wood: 25) (instead of percentage), prones infantry in range, range 9c0 (up from 7c0)
-        • MiG health 11000 (up from 8000), ammo pool 4 (down from 8), damange 14000 (up from 7000), range 8c0 (down from 9c0)
+        • MiG health 11000 (up from 8000), ammo pool 4 (down from 8), damage 14000 (up from 7000), range 8c0 (down from 9c0)
         • Missile Sub health 50000 (up from 40000)
         • Tesla Tank speed 112 (up from 92), turn speed 32 (up from 20), cannot crush infantry, damage vs heavy 120 (up from 100), reload delay 100 (down from 120), HP 30000 (down from 40000), vision 7c0/4c0 in shroud (up from 6c0/6c0)

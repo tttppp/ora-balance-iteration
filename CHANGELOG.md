@@ -53,7 +53,9 @@ in 1v1, as well as to generally buff 1-refinery builds.
 
 ##### Barracks cost 700 (up from 500), health 84000 (up from 60000)
 Since they cost more and take longer to build, skipping the barracks saves
-much more time and money than it used to.
+much more time and money than it used to. Infantry scaling is also slightly
+curtailed to allow other strategies, other than infantry spam, to be
+viable.
 
 ##### War Factory cost 1700 (down from 2000), health 127500 (down from 150000), comes with Supply Truck
 If the supply truck is immediately used, then a rax-ref-wf build barely
@@ -107,7 +109,7 @@ capabilities now match the Longbow.
 ##### Phase transport missile speed 398 (up from 388), missile turn rate 72 (up from 62), missile range limit 11c0 (up from 7c204)
 To fix unreliable anti-air.
 
-##### MiG ammo pool 4 (down from 8), damange 14000 (up from 7000), range 8c0 (down from 9c0)
+##### MiG ammo pool 4 (down from 8), damage 14000 (up from 7000), range 8c0 (down from 9c0)
 Try to lower the micro floor of this unit so it is more useable in busy
 games and not a huge attention sink.
 
