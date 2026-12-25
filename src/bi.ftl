@@ -120,8 +120,7 @@ briefing =
         • Technician light damage 30 (down from 40)
         • Silo has build radius
         • Barracks cost 700 (up from 500), health 84000 (up from 60000)
-        • War Factory cost 1700 (down from 2000), health 127500 (down from 150000), comes with Supply Truck
-        • Supply Truck health 18000 (up from 11000), speed 103 (down from 113)
+        • War Factory cost 1700 (down from 2000), health 127500 (down from 150000)
         • Dog is not slowed by Gap Generator/Mobile Gap Generator, vision 7c0 (up from 5c512)
         • Ranger vision 7c0 (up from 6c0)
         • Light Tank leaves husk, vision 6c0 (up from 5c0)
